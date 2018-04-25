@@ -1,4 +1,7 @@
-# This style is based on Seaborn-darkgrid parameters
+# This style is based on Seaborn-darkgrid parameters, the main differences are
+# Default matplotlib font (no problem using Greek letters!)
+# Larger font size for several elements
+# Colorblind friendly color cycle 
 # .15 = dark_gray
 # .8 = light_gray
 figure.facecolor: white
@@ -23,7 +26,7 @@ ytick.labelsize: 11
 legend.fontsize: 11
 
 axes.grid: True
-axes.facecolor: EAEAF2
+axes.facecolor: eeeeee
 axes.edgecolor: white
 axes.linewidth: 0
 grid.color: white
@@ -31,3 +34,6 @@ xtick.major.size: 0
 ytick.major.size: 0
 xtick.minor.size: 0
 ytick.minor.size: 0
+
+# color-blind friendly cycle designed using https://colorcyclepicker.mpetroff.net/
+axes.prop_cycle: cycler('color', ['1f77b4', 'fa7c17', '16951a', '902279', 'e6e135', 'ab100a', 'f42ebd', '58d4e1', '5acd7a', 'c06369'])
